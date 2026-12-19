@@ -1,0 +1,761 @@
+<!doctype html><html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026년 12월 19일 (토) 09:54:32 실행 기록</title><style>
+*{box-sizing:border-box}
+:root{
+  --bg:#f7f6f3; --card:#fff; --ink:#1a1a1a; --muted:#6b6b6b;
+  --line:#e3e0da; --chip:#efece6;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#16171a; --card:#1e2024; --ink:#eceae6; --muted:#9a9a9a;
+    --line:#2e3238; --chip:#282b30;
+  }
+}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",
+  "Noto Sans KR",sans-serif;line-height:1.6;-webkit-text-size-adjust:100%}
+.wrap{max-width:900px;margin:0 auto;padding:24px 18px 64px}
+header.top{padding:14px 0 22px;border-bottom:1px solid var(--line);margin-bottom:26px}
+h1{font-size:1.45rem;margin:0 0 4px;letter-spacing:-.02em}
+.date{color:var(--muted);font-size:.88rem}
+.nav{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap}
+.nav a{font-size:.8rem;text-decoration:none;color:var(--muted);
+  background:var(--chip);padding:5px 11px;border-radius:99px}
+.nav a:hover{color:var(--ink)}
+section.cat{margin-bottom:38px}
+.cathead{display:flex;align-items:baseline;gap:10px;margin-bottom:4px}
+.cathead h2{font-size:1.12rem;margin:0;letter-spacing:-.01em}
+.dot{width:9px;height:9px;border-radius:50%;flex:0 0 auto}
+.catmeta{color:var(--muted);font-size:.78rem;margin:0 0 16px 19px}
+.topic{background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:15px 17px;margin-bottom:11px}
+.topic.completed{border-color:#76a987;background:linear-gradient(90deg,var(--card),rgba(118,169,135,.08))}
+.topic.completed .ttitle{color:var(--muted)}
+.tnum{font-size:.72rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.interest-badge{display:inline-block;margin-left:7px;background:var(--chip);border-radius:99px;padding:2px 7px;color:var(--muted);font-size:.68rem;font-weight:500;vertical-align:1px}
+.ttitle{font-size:1rem;font-weight:600;margin:3px 0 6px;letter-spacing:-.01em}
+.tbasis{font-size:.87rem;color:var(--muted);margin:0 0 11px}
+.topic-tools{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:2px 0 7px}
+.complete-toggle{display:inline-flex;align-items:center;gap:6px;color:var(--muted);font-size:.78rem;cursor:pointer;user-select:none}
+.complete-toggle input{width:16px;height:16px;accent-color:#3b8f5b;cursor:pointer}
+.complete-note{color:var(--muted);font-size:.72rem}
+.trend-summary{color:var(--muted);font-size:.75rem;margin:4px 0 0 19px}
+.checkbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 13px;margin:0 0 18px;font-size:.8rem;color:var(--muted)}
+.checkbar strong{color:var(--ink)}
+.checkbar button{border:1px solid var(--line);background:var(--chip);color:var(--muted);border-radius:7px;padding:5px 9px;cursor:pointer}
+.checkbar button:hover{color:var(--ink)}
+.arts{list-style:none;margin:0;padding:11px 0 0;border-top:1px dashed var(--line)}
+.arts li{margin-bottom:7px;font-size:.83rem;line-height:1.5}
+.arts li:last-child{margin-bottom:0}
+.arts a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line)}
+.arts a:hover{border-color:var(--muted)}
+.amet{color:var(--muted);font-size:.76rem;white-space:nowrap}
+.celeb{border-style:dashed}
+.celebhead{font-size:.83rem;color:var(--muted);margin:22px 0 10px;
+  padding-top:16px;border-top:1px solid var(--line)}
+.empty{color:var(--muted);font-size:.88rem;background:var(--card);
+  border:1px dashed var(--line);border-radius:12px;padding:16px}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);
+  color:var(--muted);font-size:.78rem}
+footer a{color:var(--muted)}
+.arch{list-style:none;padding:0;margin:0}
+.arch li{padding:11px 0;border-bottom:1px solid var(--line)}
+.arch a{color:var(--ink);text-decoration:none;font-size:.95rem}
+.tracker{width:100%;border-collapse:collapse;font-size:.78rem;background:var(--card)}
+.tracker th,.tracker td{padding:8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.tracker th{color:var(--muted);font-weight:600;white-space:nowrap}
+.tracker a{color:var(--ink)}
+.dashboard-tools{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.dashboard-tools input,.dashboard-tools select{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:8px 10px;font:inherit;font-size:.82rem}
+.category-table{width:100%;border-collapse:collapse;font-size:.78rem;background:var(--card);border:1px solid var(--line)}
+.category-table th,.category-table td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.category-table th{color:var(--muted);font-weight:600;white-space:nowrap}
+.category-table a{color:var(--ink);font-weight:600;text-decoration:none}
+.category-table a:hover{text-decoration:underline}
+.tag{display:inline-block;background:var(--chip);border-radius:99px;padding:2px 7px;color:var(--muted);font-size:.7rem;white-space:nowrap}
+.dashboard-check{white-space:nowrap;color:var(--muted);font-size:.75rem}
+.dashboard-check input{accent-color:#3b8f5b}
+@media (max-width:700px){.category-table{display:block;overflow-x:auto;white-space:nowrap}.category-table td.topic-cell{white-space:normal;min-width:230px}}
+.status{white-space:nowrap;font-weight:600}
+.detail-link{display:inline-block;margin:2px 0 10px;color:var(--muted);font-size:.78rem;text-decoration:none}
+.detail-link:hover{color:var(--ink)}
+.hero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:18px}
+.hero h2{margin:0 0 8px;font-size:1.35rem;letter-spacing:-.02em}
+.hero p{margin:0;color:var(--muted)}
+.warning{background:#fff7ed;border:1px solid #fed7aa;color:#9a3412;border-radius:10px;padding:13px 15px;margin:16px 0}
+@media (prefers-color-scheme:dark){.warning{background:#2c2117;border-color:#7c4a20;color:#fdba74}}
+.detail-section{margin:24px 0}
+.detail-section h3{font-size:1rem;margin:0 0 9px}
+.detail-section ul,.detail-section ol{margin:0;padding-left:22px}
+.detail-section li{margin:6px 0}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{display:inline-block;background:var(--chip);border-radius:99px;padding:4px 10px;color:var(--muted);font-size:.78rem}
+.sources{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.source-card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}
+.source-card a{color:var(--ink);font-weight:600;text-decoration:none}
+.source-card p{font-size:.82rem;color:var(--muted);margin:6px 0 0}
+.table-scroll{overflow-x:auto}
+.comparison{width:100%;border-collapse:collapse;font-size:.78rem;background:var(--card)}
+.comparison th,.comparison td{padding:8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.comparison th{color:var(--muted);font-weight:600;white-space:nowrap}
+.comparison a{color:var(--ink)}
+.stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:0 0 18px}
+.stat-card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:13px}
+.stat-card strong{display:block;font-size:1.35rem}
+.stat-card span{color:var(--muted);font-size:.76rem}
+.headline-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px}
+.headline-option{display:flex;gap:8px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:9px;padding:9px 10px;cursor:pointer}
+.headline-option:has(input:checked){border-color:#3b8f5b;box-shadow:0 0 0 1px #3b8f5b inset}
+.headline-option input{margin-top:4px;accent-color:#3b8f5b}
+.headline-option span{font-size:.83rem;line-height:1.45}
+.frame-tag{display:inline-block;margin-right:6px;color:var(--muted);font-size:.7rem;background:var(--chip);border-radius:99px;padding:1px 6px}
+.headline-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 10px}
+.headline-actions button{border:1px solid var(--line);background:var(--chip);color:var(--muted);border-radius:7px;padding:6px 10px;cursor:pointer}
+.headline-actions button:hover{color:var(--ink)}
+.selected-headline{color:var(--muted);font-size:.8rem}
+.similarity-list{display:grid;gap:7px}
+.similarity-row{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:9px 11px}
+.similarity-row.high{border-color:#e09a87;background:#fff8f5}
+.similarity-row.low{border-color:#8bb99a}
+@media (prefers-color-scheme:dark){.similarity-row.high{background:#2b211d}.similarity-row.low{background:#1b2920}}
+.similarity-row summary{cursor:pointer;display:flex;justify-content:space-between;gap:10px;list-style:none;font-size:.83rem}
+.similarity-row summary::-webkit-details-marker{display:none}
+.similarity-score{white-space:nowrap;color:var(--muted);font-size:.75rem}
+.similarity-row p{font-size:.78rem;color:var(--muted);margin:8px 0 0}
+.similarity-row a{color:var(--ink)}
+.method-note{color:var(--muted);font-size:.78rem;margin:0 0 10px}
+.judgment{background:var(--chip);border-radius:9px;padding:10px 12px;font-size:.82rem;margin-bottom:10px}
+.judgment strong{margin-right:5px}
+.back{margin-bottom:16px;font-size:.82rem}
+.back a{color:var(--muted);text-decoration:none}
+</style></head><body><div class="wrap">
+<header class="top"><h1>브리핑 실행 기록</h1>
+<div class="date">2026년 12월 19일 (토) · 09:54:32 실행</div>
+<nav class="nav"><a href="../">최신 브리핑</a><a href="../keywords/">키워드 연구</a><a href="../archive.html">날짜별 보관</a><a href="../category.html">카테고리별</a><a href="../celebrity.html">연예인 정보</a><a href="../stats.html">통계</a><a href="../tracker.html">작성 관리</a></nav></header>
+<div class="checkbar"><strong data-check-summary>완료 0 / 전체 0</strong><span>이 실행 기록의 완료 표시는 이 브라우저에 저장됩니다.</span><button type="button" data-reset-checks>이 페이지 체크 지우기</button></div>
+<section class="cat"><div class="cathead"><span class="dot" style="background:#1d6f5c"></span><h2>경제 · 한국 주식</h2></div><article class="topic">
+<div class="tnum">01<span class="interest-badge">관심도 86 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:economy_kr_stock:20e0460901b82e0f">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">나스닥 1.9% 상승… 엔비디아 반등에도 마이크론 6% 급락</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://it.chosun.com/news/articleView.html?idxno=3000000003790" target="_blank" rel="noopener">나스닥 1.9% 상승… 엔비디아 반등에도 마이크론 6% 급락</a> <span class="amet">· 네이버뉴스 12/19 08:48</span></li><li><a href="https://www.topstarnews.net/news/articleView.html?idxno=16304565" target="_blank" rel="noopener">미국증시 3일 연속 상승…나스닥 1.92%↑에도 마이크론 급락, 반도체 온...</a> <span class="amet">· 네이버뉴스 12/19 07:22</span></li><li><a href="https://www.jemin.com/news/articleView.html?idxno=853126" target="_blank" rel="noopener">뉴욕증시, 사흘째 상승에도 마이크론 6%대 하락…나스닥 한 주간 5.5% 올...</a> <span class="amet">· 네이버뉴스 12/19 08:12</span></li></ul>
+</article><article class="topic">
+<div class="tnum">02<span class="interest-badge">관심도 80 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:economy_kr_stock:aaa732f260cec3b9">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">코스피 임원 10명 중 7명 자사주 투자 손실…평가액 387억원 증발</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.thepublic.kr/news/articleView.html?idxno=332263" target="_blank" rel="noopener">코스피 임원 10명 중 7명 자사주 투자 손실…평가액 387억원 증발</a> <span class="amet">· 네이버뉴스 12/19 09:06</span></li><li><a href="https://www.goodkyung.com/news/articleView.html?idxno=294645" target="_blank" rel="noopener">올해 코스피 자사주 매입 102조원, 소각 94조원⋯자사주 소각 4.6배 확대</a> <span class="amet">· 네이버뉴스 12/18 17:52</span></li><li><a href="https://www.ppss.kr/news/articleView.html?idxno=327481" target="_blank" rel="noopener">코스피 자사주 매입 결정액 102조원·소각 94조원 육박…주주환원 확대...</a> <span class="amet">· 네이버뉴스 12/18 16:40</span></li></ul>
+</article><article class="topic">
+<div class="tnum">03<span class="interest-badge">관심도 79 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:economy_kr_stock:306bf8b988725589">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">성탄절 선물 될까…코스닥 새내기 4곳 증시 데뷔 [주간 IPO]</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.etoday.co.kr/news/view/2662450" target="_blank" rel="noopener">성탄절 선물 될까…코스닥 새내기 4곳 증시 데뷔 [주간 IPO]</a> <span class="amet">· 네이버뉴스 12/19 09:00</span></li><li><a href="http://www.queen.co.kr/news/articleView.html?idxno=468214" target="_blank" rel="noopener">[ 오늘 증시 ] 코스피, 마이크론 쇼크·일본 금리 인상에 5150선 약보합…외...</a> <span class="amet">· 네이버뉴스 12/18 16:40</span></li><li><a href="https://biz.sbs.co.kr/article_hub/20000353786?division=NAVER" target="_blank" rel="noopener">박스권에 갇힌 코스피…극심한 변동성은 언제 해소될까 [ 증시 인사이트...</a> <span class="amet">· 네이버뉴스 12/18 16:40</span></li></ul>
+</article><article class="topic">
+<div class="tnum">04<span class="interest-badge">관심도 76 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:economy_kr_stock:64cd040360ff82bf">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">[김이코의 시장분석]엔비디아·AMD 주가 회복...반도체 투심 바닥 찍었나</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.mediapen.com/news/view/1145936" target="_blank" rel="noopener">[김이코의 시장분석]엔비디아·AMD 주가 회복...반도체 투심 바닥 찍었나</a> <span class="amet">· 네이버뉴스 12/19 09:20</span></li><li><a href="https://www.startuptoday.co.kr/news/articleView.html?idxno=822361" target="_blank" rel="noopener">[ 오늘 증시 ] 엔비디아 뛰고 마이크론 웃고…반도체 훈풍에 코스피 5200선</a> <span class="amet">· 네이버뉴스 12/18 10:18</span></li><li><a href="https://www.hankyung.com/article/202612188063i" target="_blank" rel="noopener">[개장시황] 반도체 상승 전환에 코스피 5200 회복...양자보안·조선주 강세</a> <span class="amet">· 한국경제 | 뉴스 | 증권 12/18 09:55</span></li></ul>
+</article><article class="topic">
+<div class="tnum">05<span class="interest-badge">관심도 76 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:economy_kr_stock:f750d2929c7ec6dd">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">“김혜성 당장 트레이드 요청해” 강정호 말 들어야하나→美 충격 전망 떴다 “KIM 내년에도 마이너리그 잔류 유력&quot;</div>
+<p class="tbasis">Chosunbiz 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://biz.chosun.com/sports/baseball/2026/12/19/GAYTEM3EMVSTEYTGMJTGKYLCGM/" target="_blank" rel="noopener">“김혜성 당장 트레이드 요청해” 강정호 말 들어야하나→美 충격 전망 떴다 “KIM 내년에도 마이너리그 잔류 유력&quot;</a> <span class="amet">· Chosunbiz 12/19 08:21</span></li><li><a href="https://www.hankyung.com/article/202612188942i" target="_blank" rel="noopener">한 달 새 46% 뛴 노타…국산 AI 확산에 내년 매출 두 배 전망</a> <span class="amet">· 한국경제 | 뉴스 | 증권 12/18 14:45</span></li><li><a href="https://www.topstarnews.net/news/articleView.html?idxno=16303548" target="_blank" rel="noopener">한국증시 전망 , 마이크론 호실적에도 시간외 하락…삼성전자·SK하이닉...</a> <span class="amet">· 네이버뉴스 12/18 06:54</span></li></ul>
+</article></section><section class="cat"><div class="cathead"><span class="dot" style="background:#256d8a"></span><h2>경제 · 미국 주식</h2></div><article class="topic">
+<div class="tnum">01<span class="interest-badge">관심도 87 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:economy_us_stock:f8fdc1a45770bf36">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">서학개미 이달도 美 주식 3조원 순매수…엔비디아 1위</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.kbmaeil.com/article/20261219500031" target="_blank" rel="noopener">서학개미 이달도 美 주식 3조원 순매수…엔비디아 1위</a> <span class="amet">· 네이버뉴스 12/19 09:04</span></li><li><a href="https://www.sentv.co.kr/article/view/sentv202612190004" target="_blank" rel="noopener">서학개미, 이달 美 주식 3조원 순매수…'속슬' 대신 엔비디아</a> <span class="amet">· 네이버뉴스 12/19 08:42</span></li><li><a href="https://www.kizmom.com/news/articleView.html?idxno=114746" target="_blank" rel="noopener">서학개미, 속슬 ETF 대신 엔비디아 집중 매수…빚투 신용융자 25.7조원</a> <span class="amet">· 네이버뉴스 12/19 08:43</span></li></ul>
+</article><article class="topic">
+<div class="tnum">02<span class="interest-badge">관심도 86 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:economy_us_stock:ff585a679b7eae6e">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">'네 마녀의 날' 넘었다…뉴욕 증시 , 산타랠리 시동 걸었나</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://biz.sbs.co.kr/article_hub/20000353854?division=NAVER" target="_blank" rel="noopener">'네 마녀의 날' 넘었다…뉴욕 증시 , 산타랠리 시동 걸었나</a> <span class="amet">· 네이버뉴스 12/19 09:29</span></li><li><a href="https://www.edaily.co.kr/News/Read?newsId=01407126645680160&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article" target="_blank" rel="noopener">'산타 랠리' 시동 걸었나… 나스닥 주간 5.5%↑[월스트리트in]</a> <span class="amet">· 네이버뉴스 12/19 06:50</span></li><li><a href="https://www.seoulfn.com/news/articleView.html?idxno=646256" target="_blank" rel="noopener">[뉴욕 증시 ] 사흘째 상승 랠리, 반도체 주춤···앤트로픽 12%↑·마이크...</a> <span class="amet">· 네이버뉴스 12/19 08:39</span></li></ul>
+</article><article class="topic">
+<div class="tnum">03<span class="interest-badge">관심도 86 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:economy_us_stock:40af3f3e61a04d4e">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">뉴욕증시 사흘째 상승… 테슬라 ·팔란티어 4%대 강세, 마이크론은 호실적...</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.betanews.net/article/view/beta202612190007" target="_blank" rel="noopener">뉴욕증시 사흘째 상승… 테슬라 ·팔란티어 4%대 강세, 마이크론은 호실적...</a> <span class="amet">· 네이버뉴스 12/19 08:38</span></li><li><a href="https://www.news1.kr/world/usa-canada/6392226" target="_blank" rel="noopener">[뉴욕마감] 테슬라 ·MS 등 대형주 강세에 사흘째 상승…나스닥 1.92%↑</a> <span class="amet">· 네이버뉴스 12/19 06:32</span></li><li><a href="https://www.news2day.co.kr/article/20261219500005" target="_blank" rel="noopener">뉴욕증시, 마이크론 급락에도 사흘째 랠리…나스닥 1.92% 상승</a> <span class="amet">· 네이버뉴스 12/19 06:46</span></li></ul>
+</article><article class="topic">
+<div class="tnum">04<span class="interest-badge">관심도 85 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:economy_us_stock:5796d21e47b8e34b">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">앤트로픽 12.8% 급등… 상장 한 달 만에 시총 2조달러 돌파</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://it.chosun.com/news/articleView.html?idxno=3000000003791" target="_blank" rel="noopener">앤트로픽 12.8% 급등… 상장 한 달 만에 시총 2조달러 돌파</a> <span class="amet">· 네이버뉴스 12/19 09:00</span></li><li><a href="http://www.joseilbo.com/news/news_read.php?uid=582195&amp;class=53&amp;grp=" target="_blank" rel="noopener">뉴욕 증시 사흘째 상승 랠리…아이온큐 11%·앤트로픽 12% 급등</a> <span class="amet">· 네이버뉴스 12/19 07:21</span></li><li><a href="https://www.mk.co.kr/news/business/12238072" target="_blank" rel="noopener">“현대모비스 40층 얼마만입니까”…시총 4.5% 소각소식에 급등</a> <span class="amet">· 매일경제 : 기업/경영 12/19 04:10</span></li></ul>
+</article><article class="topic">
+<div class="tnum">05<span class="interest-badge">관심도 77 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:economy_us_stock:deeecad470dd8ee0">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">‘속슬’ 4위 추락…12월 서학개미 투자 종목 변화</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.munhwa.com/article/11639874?ref=naver" target="_blank" rel="noopener">‘속슬’ 4위 추락…12월 서학개미 투자 종목 변화</a> <span class="amet">· 네이버뉴스 12/19 09:01</span></li><li><a href="http://www.kjdaily.com/article.php?aid=1797561038695810276" target="_blank" rel="noopener">국내 투자자, 앤트로픽·속슬 사고 마이크론 팔았다</a> <span class="amet">· 네이버뉴스 12/18 11:32</span></li><li><a href="https://www.hankyung.com/article/2026121881786" target="_blank" rel="noopener">전세계서 대박 터져도 '꼴찌'…주가 추락한 K조선 '깜짝 전망' [종목+]</a> <span class="amet">· 한국경제 | 뉴스 | 증권 12/18 10:08</span></li></ul>
+</article></section><section class="cat"><div class="cathead"><span class="dot" style="background:#3f7d5a"></span><h2>경제 · 재테크</h2></div><article class="topic">
+<div class="tnum">01<span class="interest-badge">관심도 73 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:economy_finance:d2ff945eb5198d45">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">저축성보험 비과세 축소…노후자금 이탈 우려</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="http://www.fins.co.kr/news/articleView.html?idxno=111032" target="_blank" rel="noopener">저축성보험 비과세 축소…노후자금 이탈 우려</a> <span class="amet">· 네이버뉴스 12/18 20:14</span></li><li><a href="https://www.lcnews.co.kr/news/articleView.html?idxno=213333" target="_blank" rel="noopener">저축성보험 비과세 한도 축소 논의…노후준비 위축 우려</a> <span class="amet">· 네이버뉴스 12/18 11:02</span></li><li><a href="https://www.raonnews.com/news/article.html?no=63750" target="_blank" rel="noopener">저축성보험 가입 60%는 노후 대비…보험硏 &quot;비과세 조정 신중해야&quot;</a> <span class="amet">· 네이버뉴스 12/18 09:08</span></li></ul>
+</article><article class="topic">
+<div class="tnum">02<span class="interest-badge">관심도 73 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:economy_finance:047350c91d92f3c9">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">줄넘기·로봇 축구·여자 바둑… 금융사 이색 스포츠 지원 ‘눈길’</div>
+<p class="tbasis">Chosunbiz 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://biz.chosun.com/stock/finance/2026/12/19/FVXW2BXPH5BX7MSFQHDDLK7GCI/" target="_blank" rel="noopener">줄넘기·로봇 축구·여자 바둑… 금융사 이색 스포츠 지원 ‘눈길’</a> <span class="amet">· Chosunbiz 12/19 07:00</span></li><li><a href="https://www.hankyung.com/article/2026121890886" target="_blank" rel="noopener">이억원 &quot;금융위, 올 한 해 '오디세이' 항해…내년 AI 자금조달 지원 숙제&quot;</a> <span class="amet">· 한국경제 | 뉴스 | 경제 12/18 15:25</span></li><li><a href="https://www.ziksir.com/news/articleView.html?idxno=157440" target="_blank" rel="noopener">BNK경남은행, 울산 청년 100여명 금융교육…자산 형성·경제적 자립 지원</a> <span class="amet">· 네이버뉴스 12/17 16:06</span></li></ul>
+</article><article class="topic">
+<div class="tnum">03<span class="interest-badge">관심도 71 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:economy_finance:e2003495a5cb50d6">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">'목욕탕, 그게 돈이 됩니다'…30대 청년의 '10억 베팅' 승부수 [권용훈의 직업불만족(族)]</div>
+<p class="tbasis">한국경제 | 뉴스 | 경제 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.hankyung.com/article/202612040702i" target="_blank" rel="noopener">'목욕탕, 그게 돈이 됩니다'…30대 청년의 '10억 베팅' 승부수 [권용훈의 직업불만족(族)]</a> <span class="amet">· 한국경제 | 뉴스 | 경제 12/19 06:00</span></li><li><a href="https://www.livesnews.com/news/article.html?no=67214" target="_blank" rel="noopener">BNK경남은행, 울산 청년 100여명 대상 금융교육 실시</a> <span class="amet">· 네이버뉴스 12/18 03:10</span></li><li><a href="https://www.lawissue.co.kr/view.php?ud=2026121722363517449817d053b9_12" target="_blank" rel="noopener">BNK경남은행, 울산 청년 100여명에 금융교육</a> <span class="amet">· 네이버뉴스 12/17 22:52</span></li></ul>
+</article><article class="topic">
+<div class="tnum">04<span class="interest-badge">관심도 54 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:economy_finance:93f828eadd9f34a6">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">방탄소년단 ‘아리랑’, 영국 NME ‘2026년 최고의 앨범’..싱가포르 경제효과만 3101억</div>
+<p class="tbasis">Chosunbiz 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://biz.chosun.com/entertainment/enter_general/2026/12/19/G5TDAYJTMJSWKYZXHA3WGZBWMQ/" target="_blank" rel="noopener">방탄소년단 ‘아리랑’, 영국 NME ‘2026년 최고의 앨범’..싱가포르 경제효과만 3101억</a> <span class="amet">· Chosunbiz 12/19 08:05</span></li><li><a href="https://www.fntimes.com/html/view.php?ud=2026121110360032401b5a221379_18" target="_blank" rel="noopener">12개월 최고 연 4.20%…부산은행 '더(The) 특판 정기예금' [이주의 은행...</a> <span class="amet">· 네이버뉴스 12/13 07:00</span></li><li><a href="https://www.ddaily.co.kr/page/view/2026121212042162464" target="_blank" rel="noopener">“잔금 12월 31일이냐, 1월이냐”…같은 해 매각 피하면 양도세 2000만원...</a> <span class="amet">· 네이버뉴스 12/12 12:05</span></li></ul>
+</article><article class="topic">
+<div class="tnum">05<span class="interest-badge">관심도 53 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:economy_finance:aa40f4ed2ab68fde">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">안개 낀 2027년, 낯선 자산보다 익숙한 자산[증권맨 Talk]</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.edaily.co.kr/News/Read?newsId=01223446645680160&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article" target="_blank" rel="noopener">안개 낀 2027년, 낯선 자산보다 익숙한 자산[증권맨 Talk]</a> <span class="amet">· 네이버뉴스 12/19 06:02</span></li><li><a href="https://www.press9.kr/news/articleView.html?idxno=90155" target="_blank" rel="noopener">KB자산운용, 'RISE 200커버드콜액티브 ETF ' 출시</a> <span class="amet">· 네이버뉴스 12/15 10:52</span></li><li><a href="https://www.newsworks.co.kr/news/articleView.html?idxno=906717" target="_blank" rel="noopener">[증권톡톡] KB운용 '200커버드콜액티브' 출시·삼성운용 고배당 ETF 삼성...</a> <span class="amet">· 네이버뉴스 12/15 09:58</span></li></ul>
+</article></section><section class="cat"><div class="cathead"><span class="dot" style="background:#7a5b2b"></span><h2>경제 · 한국 정책 이슈</h2></div><article class="topic">
+<div class="tnum">01<span class="interest-badge">관심도 87 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:economy_policy:ee4c4659f2c5519b">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">李대통령 “한은 지방이전, 균형발전 위해 불가피…정책독립 예외 안 돼”</div>
+<p class="tbasis">매일경제 : 경제 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.mk.co.kr/news/economy/12238243" target="_blank" rel="noopener">李대통령 “한은 지방이전, 균형발전 위해 불가피…정책독립 예외 안 돼”</a> <span class="amet">· 매일경제 : 경제 12/19 15:30</span></li><li><a href="https://biz.chosun.com/policy/politics/president_office/2026/12/19/Z2I6LLIJCNHXHKY3U5A6SR2HHY/" target="_blank" rel="noopener">李, 한은에 “지방이전 불가피…정책의 독립성은 예외가 될 수 없어&quot;</a> <span class="amet">· Chosunbiz 12/19 06:18</span></li><li><a href="https://www.newsworks.co.kr/news/articleView.html?idxno=907399" target="_blank" rel="noopener">李 대통령 &quot;한은도 예외 아냐&quot;…관련법 논란에도 지방 이전 공개 압박</a> <span class="amet">· 네이버뉴스 12/19 09:38</span></li></ul>
+</article><article class="topic">
+<div class="tnum">02<span class="interest-badge">관심도 86 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:economy_policy:2e88a55a410a31ae">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">[다음주 경제 ] 정부 내년 경제 전망은…한은 금융안정 점검도</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.yna.co.kr/view/AKR20261218177800002?input=1195m" target="_blank" rel="noopener">[다음주 경제 ] 정부 내년 경제 전망은…한은 금융안정 점검도</a> <span class="amet">· 네이버뉴스 12/19 09:31</span></li><li><a href="https://news.einfomax.co.kr/news/articleView.html?idxno=4450440" target="_blank" rel="noopener">[다음주 재정 경제 부 등 경제 부처 일정]</a> <span class="amet">· 네이버뉴스 12/19 08:02</span></li><li><a href="https://www.edaily.co.kr/News/Read?newsId=01220166645680160&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article" target="_blank" rel="noopener">금융 안정보고서 내는 한은…시선은 '지방 이전 명단'에[한은 미리보기]</a> <span class="amet">· 네이버뉴스 12/19 06:02</span></li></ul>
+</article><article class="topic">
+<div class="tnum">03<span class="interest-badge">관심도 81 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:economy_policy:a4919b51f285a50a">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">서울·경기 토허제 6개월 연장…집값 잡으려다 전세난 키우나</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.thepublic.kr/news/articleView.html?idxno=332267" target="_blank" rel="noopener">서울·경기 토허제 6개월 연장…집값 잡으려다 전세난 키우나</a> <span class="amet">· 네이버뉴스 12/19 09:06</span></li><li><a href="https://www.dailysportshankook.co.kr/news/articleView.html?idxno=436872" target="_blank" rel="noopener">|심층분석| 서울 전역·경기 12곳 토허구역 6개월 연장…집값 안정인가...</a> <span class="amet">· 네이버뉴스 12/18 21:22</span></li><li><a href="https://www.businessplus.kr/news/articleView.html?idxno=121740" target="_blank" rel="noopener">[뉴스+]서울 전역·경기 12곳 토허구역 6개월 더 연장…집값 잡을까? 거...</a> <span class="amet">· 네이버뉴스 12/18 17:28</span></li></ul>
+</article><article class="topic">
+<div class="tnum">04<span class="interest-badge">관심도 81 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:economy_policy:350c2d0db0bb9cc0">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">한은 간부 &quot;지방 이전 안 된다는 게 아냐…일 잘할 곳이 서울&quot;</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.yna.co.kr/view/AKR20261218171800002?input=1195m" target="_blank" rel="noopener">한은 간부 &quot;지방 이전 안 된다는 게 아냐…일 잘할 곳이 서울&quot;</a> <span class="amet">· 네이버뉴스 12/19 09:00</span></li><li><a href="https://www.press9.kr/news/articleView.html?idxno=90533" target="_blank" rel="noopener">조상호 세종시장 &quot;한은 독립성, 서울에 있다고 지켜지나&quot;…지방 이전 반...</a> <span class="amet">· 네이버뉴스 12/18 19:10</span></li><li><a href="https://www.sedaily.com/article/20128679?ref=naver" target="_blank" rel="noopener">세종시장 “한은 독립성, 서울 있다고 지켜지는 것 아냐”</a> <span class="amet">· 네이버뉴스 12/18 20:48</span></li></ul>
+</article><article class="topic">
+<div class="tnum">05<span class="interest-badge">관심도 65 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:economy_policy:f67e22b2897e2262">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">[2026결산/부동산] 집값은 꺾이고 전셋값은 뛰고…엇갈린 주택시장, 깊어...</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.ddaily.co.kr/page/view/2026121411161054806" target="_blank" rel="noopener">[2026결산/부동산] 집값은 꺾이고 전셋값은 뛰고…엇갈린 주택시장, 깊어...</a> <span class="amet">· 네이버뉴스 12/19 09:01</span></li><li><a href="https://www.mediapen.com/news/view/1145263" target="_blank" rel="noopener">[2026 부동산 결산②]규제와 세금, 시장을 얼마나 움직였나</a> <span class="amet">· 네이버뉴스 12/17 10:16</span></li><li><a href="https://www.yna.co.kr/view/AKR20261214171600003?input=1195m" target="_blank" rel="noopener">[2026결산] 강남 잡히니 비강남 뜨고…수도권 주택 시장 '북고남저'</a> <span class="amet">· 네이버뉴스 12/17 07:11</span></li></ul>
+</article></section><section class="cat"><div class="cathead"><span class="dot" style="background:#8a5a44"></span><h2>경제 · 부동산</h2></div><article class="topic">
+<div class="tnum">01<span class="interest-badge">관심도 76 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:economy_property:e3841106a2c21d71">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">33억 찍던 올파포 국평, 23억원에 급매…서울 집값 하락장 접어드나</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://view.asiae.co.kr/article/2026121718403426783" target="_blank" rel="noopener">33억 찍던 올파포 국평, 23억원에 급매…서울 집값 하락장 접어드나</a> <span class="amet">· 네이버뉴스 12/19 07:00</span></li><li><a href="https://www.newscj.com/news/articleView.html?idxno=3458757" target="_blank" rel="noopener">[천지일보 이슈종합] 서울 집값 하락에도 토허구역 연장·정부 부채 역대...</a> <span class="amet">· 네이버뉴스 12/19 07:00</span></li><li><a href="https://www.tfmedia.co.kr/news/article.html?no=209840" target="_blank" rel="noopener">[이슈체크] 서울 집값 하락 가속…질서 있는 안정 가능할까</a> <span class="amet">· 네이버뉴스 12/17 14:04</span></li></ul>
+</article><article class="topic">
+<div class="tnum">02<span class="interest-badge">관심도 75 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:economy_property:42c3170d360997d2">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">토허구역 연장 배경은…‘ 부동산 시장 불안’ 판단한 듯</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.seoul.co.kr/news/economy/estate/2026/12/18/20261218500271?wlog_tag3=naver" target="_blank" rel="noopener">토허구역 연장 배경은…‘ 부동산 시장 불안’ 판단한 듯</a> <span class="amet">· 네이버뉴스 12/18 17:07</span></li><li><a href="https://www.edaily.co.kr/News/Read?newsId=03329206645679832&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article" target="_blank" rel="noopener">'토허제 연장에도 10억 이하 아파트는 뛴다… 전세 난의 역설'</a> <span class="amet">· 네이버뉴스 12/18 15:36</span></li><li><a href="http://www.breaknews.com/1261665" target="_blank" rel="noopener">토허제 6개월 연장.. 집값 은 '약보합', 전월세 부담 커질 듯</a> <span class="amet">· 네이버뉴스 12/18 15:30</span></li></ul>
+</article><article class="topic">
+<div class="tnum">03<span class="interest-badge">관심도 72 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:economy_property:cff37f47f7e35adf">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">2010년 통계 공개 이래 최고치... 신혼부부의 서울 부동산 매수세 폭증 ...</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.wikitree.co.kr/articles/1184459" target="_blank" rel="noopener">2010년 통계 공개 이래 최고치... 신혼부부의 서울 부동산 매수세 폭증 ...</a> <span class="amet">· 네이버뉴스 12/18 16:12</span></li><li><a href="https://www.news1.kr/society/general-society/6391285" target="_blank" rel="noopener">&quot;전세는 없고 월세도 비싸…신혼부부 '생존 매수' 내년 더 심해진다&quot;</a> <span class="amet">· 네이버뉴스 12/18 10:22</span></li><li><a href="https://www.rcast.co.kr/news/articleView.html?idxno=32352" target="_blank" rel="noopener">대출은 막혔는데 집값 은 올랐다… 2026년 부동산 시장 핫이슈</a> <span class="amet">· 네이버뉴스 12/18 09:00</span></li></ul>
+</article><article class="topic">
+<div class="tnum">04<span class="interest-badge">관심도 72 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:economy_property:ab4703a9fead9035">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">[청년독립만세] 내년 수도권 주거생활 '지원'...청년 전월세·임차보증...</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.youthdaily.co.kr/news/article.html?no=231423" target="_blank" rel="noopener">[청년독립만세] 내년 수도권 주거생활 '지원'...청년 전월세·임차보증...</a> <span class="amet">· 네이버뉴스 12/19 08:00</span></li><li><a href="https://www.businessplus.kr/news/articleView.html?idxno=121666" target="_blank" rel="noopener">[요즘 부동산+/㊲] 전세 도 월세도 '고공행진'…내년 '주거비 폭탄 곡소리...</a> <span class="amet">· 네이버뉴스 12/18 07:46</span></li><li><a href="https://www.khan.co.kr/article/202612171654021" target="_blank" rel="noopener">수도권 집, 세주고 지방 가면 월 463만원 꼬박꼬박…내년 1월부터 주택연...</a> <span class="amet">· 네이버뉴스 12/17 16:54</span></li></ul>
+</article><article class="topic">
+<div class="tnum">05<span class="interest-badge">관심도 70 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:economy_property:6731e7fa62e91388">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">얼어붙은 서울 아파트 거래…82%가 15억 이하</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://biz.heraldcorp.com/article/10973901?ref=naver" target="_blank" rel="noopener">얼어붙은 서울 아파트 거래…82%가 15억 이하</a> <span class="amet">· 네이버뉴스 12/18 11:38</span></li><li><a href="https://www.ytn.co.kr/_ln/0102_202612180719435046" target="_blank" rel="noopener">서울 아파트값, 3주 연속 하락 중인데...이사철 앞두고 전월세값 고공행...</a> <span class="amet">· 네이버뉴스 12/18 07:19</span></li><li><a href="https://www.newsis.com/view/NISX20261216_0003911618" target="_blank" rel="noopener">&quot;빚내서 산 집, 빚 못 갚아 경매로&quot;…서울 아파트 경매 급증</a> <span class="amet">· 네이버뉴스 12/18 06:00</span></li></ul>
+</article></section><section class="cat"><div class="cathead"><span class="dot" style="background:#a33a5b"></span><h2>건강 · 최신 이슈</h2></div><article class="topic">
+<div class="tnum">01<span class="interest-badge">관심도 79 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:health_current:c4e29832f5078b04">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">“빵 먹으면서 혈당 관리한다”…잼 대신 ‘이 음식’ 바르면 포만감까지, 뭐길래? / 황재균, 6개월 만에 20㎏ 뺐다가…“눈앞이 깜깜” 무슨 일? / 배앓이·피부트러블 잦다면⋯‘이 식품’으로 면역력 높여야</div>
+<p class="tbasis">코메디닷컴 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://kormedi.com/2927719/" target="_blank" rel="noopener">“빵 먹으면서 혈당 관리한다”…잼 대신 ‘이 음식’ 바르면 포만감까지, 뭐길래? / 황재균, 6개월 만에 20㎏ 뺐다가…“눈앞이 깜깜” 무슨 일? / 배앓이·피부트러블 잦다면⋯‘이 식품’으로 면역력 높여야</a> <span class="amet">· 코메디닷컴 12/19 06:05</span></li><li><a href="https://dgmbc.com/NewsArticle/878992" target="_blank" rel="noopener">고혈압·당뇨 관리센터 20곳 신설 추진···경주·포항은 2028년 전환</a> <span class="amet">· 네이버뉴스 12/18 17:10</span></li><li><a href="https://www.upkoreanews.kr/news/articleView.html?idxno=101823" target="_blank" rel="noopener">휴온스엔, 여성 건강 브랜드 '마이시톨' 인수 1년 7개월 만에 '생리통 완...</a> <span class="amet">· 네이버뉴스 12/18 16:10</span></li></ul>
+</article><article class="topic">
+<div class="tnum">02<span class="interest-badge">관심도 75 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:health_current:8c2432bf53e5f684">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">다제내성결핵 치료 짧아지자 '중도 포기' 줄었다</div>
+<p class="tbasis">청년의사 - 전체기사 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045592" target="_blank" rel="noopener">다제내성결핵 치료 짧아지자 '중도 포기' 줄었다</a> <span class="amet">· 청년의사 - 전체기사 12/18 21:04</span></li><li><a href="https://kormedi.com/?p=2927413" target="_blank" rel="noopener">다제내성결핵 치료 기간 절반 이하로 줄였더니⋯중단율 3분의 1 수준으로</a> <span class="amet">· 네이버뉴스 12/18 13:56</span></li><li><a href="https://www.newsis.com/view/NISX20261218_0003914719" target="_blank" rel="noopener">다제내성결핵 단기요법 1년…치료 중단율 3분의1 감소</a> <span class="amet">· 네이버뉴스 12/18 13:20</span></li></ul>
+</article><article class="topic">
+<div class="tnum">03<span class="interest-badge">관심도 72 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:health_current:53bf4a424f2ee985">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">술 덜 마시고 더 걷는데∙∙∙성인 비만율 10년 새 24.8% 증가</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.biotimes.co.kr/news/articleView.html?idxno=37072" target="_blank" rel="noopener">술 덜 마시고 더 걷는데∙∙∙성인 비만율 10년 새 24.8% 증가</a> <span class="amet">· 네이버뉴스 12/18 14:30</span></li><li><a href="https://www.goodnews1.com/news/articleView.html?idxno=467673" target="_blank" rel="noopener">전국 성인 비만율 30% 돌파…6년째 상승</a> <span class="amet">· 네이버뉴스 12/18 11:26</span></li><li><a href="https://www.ktv.go.kr/content/view?content_id=765793" target="_blank" rel="noopener">더 걷고 술 덜 마셔도···성인 3명 중 1명 이상 비만</a> <span class="amet">· 네이버뉴스 12/18 09:50</span></li></ul>
+</article><article class="topic">
+<div class="tnum">04<span class="interest-badge">관심도 72 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:health_current:eba136580c31c9f5">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">쿠팡로지스틱스서비스, 택배기사 혹한기 건강 관리 제주까지 확대...11월...</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.thebigdata.co.kr/view.php?ud=202612181345591710d0a8833aad_23" target="_blank" rel="noopener">쿠팡로지스틱스서비스, 택배기사 혹한기 건강 관리 제주까지 확대...11월...</a> <span class="amet">· 네이버뉴스 12/18 16:14</span></li><li><a href="http://www.newsdream.kr/news/articleView.html?idxno=124708" target="_blank" rel="noopener">쿠팡로지스틱스서비스, 제주까지 택배기사 혹한기 건강 관리 확대</a> <span class="amet">· 네이버뉴스 12/18 09:20</span></li><li><a href="https://www.newsmap.co.kr/news/articleView.html?idxno=7042" target="_blank" rel="noopener">쿠팡로지스틱스서비스, 택배기사 건강 관리 캠페인 제주지역까지 확대</a> <span class="amet">· 네이버뉴스 12/18 10:14</span></li></ul>
+</article><p class="celebhead">연예인 건강 이슈</p><article class="topic celeb">
+<div class="tnum">01<span class="interest-badge">관심도 85 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:health_current:celeb:339c8f1cd384c6d4">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">故 윤석화, 오늘(19일) 안타까운 1주기…뇌종양 투병 끝 별세 [엑's 투데...</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.xportsnews.com/article/2230367" target="_blank" rel="noopener">故 윤석화, 오늘(19일) 안타까운 1주기…뇌종양 투병 끝 별세 [엑's 투데...</a> <span class="amet">· 네이버뉴스 12/19 09:37</span></li><li><a href="https://isplus.com/article/view/isp202612190005" target="_blank" rel="noopener">뇌종양 투병 끝 별세…故 윤석화, 오늘(19일) 사망 1주기</a> <span class="amet">· 네이버뉴스 12/19 09:18</span></li><li><a href="https://www.mydaily.co.kr/page/view/2026121901594719705" target="_blank" rel="noopener">'연극계 대모' 故 윤석화, 뇌종양 투병 끝 별세…오늘(19일) 1주기 [MD투...</a> <span class="amet">· 네이버뉴스 12/19 02:00</span></li></ul>
+</article><article class="topic celeb">
+<div class="tnum">02<span class="interest-badge">관심도 85 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:health_current:celeb:03b7198512b5556b">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">김민, 산불 초기 진압 미담→아버지 유품에 눈물…최고 시청률 6.5%</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="http://www.stoo.com/article.php?aid=110447195969" target="_blank" rel="noopener">김민, 산불 초기 진압 미담→아버지 유품에 눈물…최고 시청률 6.5%</a> <span class="amet">· 네이버뉴스 12/19 09:18</span></li><li><a href="https://mhnse.com/news/articleView.html?idxno=1742478" target="_blank" rel="noopener">김민, 아버지 유품 오토바이 간직한 이유… &quot;아들의 마지막 반항&quot; ('나혼...</a> <span class="amet">· 네이버뉴스 12/19 09:15</span></li><li><a href="https://www.sportschosun.com/entertainment/2026-12-19/202612190100109790008428" target="_blank" rel="noopener">김민, 父 유품 오토바이 절대 안 파는 이유…&quot;아들의 마지막 반항&quot;</a> <span class="amet">· 네이버뉴스 12/19 00:07</span></li></ul>
+</article></section><section class="cat"><div class="cathead"><span class="dot" style="background:#c06a3a"></span><h2>건강 · 생활 건강 정보</h2></div><article class="topic">
+<div class="tnum">01<span class="interest-badge">관심도 78 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:health_info:0a00b02eca98b7a6">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">&quot;운동도 하는데 왜 더 아플까&quot;…1인가구가 놓친 건강 습관 [통계 리플레...</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.edaily.co.kr/News/Read?newsId=01453046645680160&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article" target="_blank" rel="noopener">&quot;운동도 하는데 왜 더 아플까&quot;…1인가구가 놓친 건강 습관 [통계 리플레...</a> <span class="amet">· 네이버뉴스 12/19 07:02</span></li><li><a href="https://kormedi.com/2927587/" target="_blank" rel="noopener">“건강하게 오래 살고 싶으면 ‘이 음식’ 자주 드세요”…건강 장수에 좋은 생활 습관 5가지</a> <span class="amet">· 코메디닷컴 12/18 22:05</span></li><li><a href="https://www.mdtoday.co.kr/news/articleView.html?idxno=632419" target="_blank" rel="noopener">나이 들어도 뇌 건강 지키려면… 걷기 만큼 중요한 '근력 운동 '</a> <span class="amet">· 네이버뉴스 12/18 08:38</span></li></ul>
+</article><article class="topic">
+<div class="tnum">02<span class="interest-badge">관심도 78 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:health_info:74a5e5010d405d36">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">[오늘의 운세] 12월 19일</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.pointdaily.co.kr/news/articleView.html?idxno=329738" target="_blank" rel="noopener">[오늘의 운세] 12월 19일</a> <span class="amet">· 네이버뉴스 12/19 06:00</span></li><li><a href="https://www.hankyung.com/article/2026120727737" target="_blank" rel="noopener">[오늘의 운세] 2026년 12월 19일 별자리 운세</a> <span class="amet">· 네이버뉴스 12/19 00:01</span></li><li><a href="https://www.bntnews.co.kr/article/view/bnt202612180306" target="_blank" rel="noopener">오늘의운세 12월19일 띠별운세</a> <span class="amet">· 네이버뉴스 12/18 21:04</span></li></ul>
+</article><article class="topic">
+<div class="tnum">03<span class="interest-badge">관심도 73 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:health_info:5dd6387d0ef5379d">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">&quot;저지방 고집할 필요 없다”… 일반 우유, 체지방 증가 없이 필수 영양...</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.fnnews.com/news/202612181334036331" target="_blank" rel="noopener">&quot;저지방 고집할 필요 없다”… 일반 우유, 체지방 증가 없이 필수 영양...</a> <span class="amet">· 네이버뉴스 12/18 14:16</span></li><li><a href="https://www.thebilliards.kr/news/articleView.html?idxno=32823" target="_blank" rel="noopener">'우유·유제품 섭취 늘렸더니' 콜레스테롤 유의한 증가 없이 영양소 섭...</a> <span class="amet">· 네이버뉴스 12/18 11:00</span></li><li><a href="https://www.hankyung.com/article/202612188405O" target="_blank" rel="noopener">토론토대 연구팀 &quot;일반 우유 매일 섭취해도 체중· 콜레스테롤 유의한 증...</a> <span class="amet">· 네이버뉴스 12/18 11:54</span></li></ul>
+</article><article class="topic">
+<div class="tnum">04<span class="interest-badge">관심도 72 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:health_info:d89fda7ce612f233">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">'46세' 장윤정, 이미 갱년기 접어들었다..&quot;슬프고 내 처지 한탄스러워&quot; ...</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.starnewskorea.com/star/2026/12/18/2026121820251699483" target="_blank" rel="noopener">'46세' 장윤정, 이미 갱년기 접어들었다..&quot;슬프고 내 처지 한탄스러워&quot; ...</a> <span class="amet">· 네이버뉴스 12/18 20:51</span></li><li><a href="https://www.mydaily.co.kr/page/view/2026121809455409182" target="_blank" rel="noopener">장윤정, 갱년기에 무너졌다…&quot;내 처지 한탄스럽고 슬퍼&quot; [마데핫리뷰]</a> <span class="amet">· 네이버뉴스 12/18 10:27</span></li><li><a href="https://www.newsis.com/view/NISX20261218_0003914147" target="_blank" rel="noopener">47세 장윤정, 갱년기 고백 &quot;정신력으로 안 되더라&quot;</a> <span class="amet">· 네이버뉴스 12/18 05:05</span></li></ul>
+</article><article class="topic">
+<div class="tnum">05<span class="interest-badge">관심도 72 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:health_info:154884d3b52386a6">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">코골이, 수면 무호흡 운동으로 개선할 수 있습니다! / 가톨릭대 성빈센트...</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="http://aftertherain.kr/sub/contents/view.php?seq=98623" target="_blank" rel="noopener">코골이, 수면 무호흡 운동으로 개선할 수 있습니다! / 가톨릭대 성빈센트...</a> <span class="amet">· 네이버뉴스 12/19 00:00</span></li><li><a href="https://news.hidoc.co.kr/news/articleView.html?idxno=71606" target="_blank" rel="noopener">&quot;나이 들면 다 코 곤다?&quot;… 병원 가야 할 ' 수면 무호흡증' 신호 3가지</a> <span class="amet">· 네이버뉴스 12/18 17:10</span></li><li><a href="https://www.jemin.com/news/articleView.html?idxno=852549" target="_blank" rel="noopener">술·담배 줄고 운동 열심히…제주 건강 지표 개선</a> <span class="amet">· 네이버뉴스 12/17 18:00</span></li></ul>
+</article></section><section class="cat"><div class="cathead"><span class="dot" style="background:#6b7d3e"></span><h2>리빙</h2></div><article class="topic">
+<div class="tnum">01<span class="interest-badge">관심도 38 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:living:605324c385ca3950">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">삼성전자, 美 5위 주택건설사에 생활 가전 독점 공급…2029년까지</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.gokorea.kr/news/articleView.html?idxno=889425" target="_blank" rel="noopener">삼성전자, 美 5위 주택건설사에 생활 가전 독점 공급…2029년까지</a> <span class="amet">· 네이버뉴스 12/16 11:00</span></li><li><a href="https://www.delighti.co.kr/news/articleView.html?idxno=126864" target="_blank" rel="noopener">삼성전자, 美 5위 건설사 '메리티지 홈즈'에 가전 독점 공급</a> <span class="amet">· 네이버뉴스 12/16 10:38</span></li><li><a href="http://www.hansbiz.co.kr/news/articleView.html?idxno=894622" target="_blank" rel="noopener">삼성전자, 美 5위 건설사 뚫었다… 가전 독점 공급</a> <span class="amet">· 네이버뉴스 12/16 08:30</span></li></ul>
+</article></section><section class="cat"><div class="cathead"><span class="dot" style="background:#2f5b9c"></span><h2>카테크 · 자동차</h2></div><article class="topic">
+<div class="tnum">01<span class="interest-badge">관심도 85 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:cartech_auto:0efdce9683cf3490">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">볼보차, 벨기에 헨트 공장 75%·청두 공장 지리에 매각…총 5억8천만달러</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.jemin.com/news/articleView.html?idxno=853069" target="_blank" rel="noopener">볼보차, 벨기에 헨트 공장 75%·청두 공장 지리에 매각…총 5억8천만달러</a> <span class="amet">· 네이버뉴스 12/19 07:16</span></li><li><a href="https://biz.sbs.co.kr/article_hub/20000353846?division=NAVER" target="_blank" rel="noopener">볼보, 벨기에·중국 공장 7천800억원에 매각...中지리, 유럽 생산거점 확...</a> <span class="amet">· 네이버뉴스 12/19 06:43</span></li><li><a href="https://www.ytn.co.kr/_ln/0104_202612190535346386" target="_blank" rel="noopener">볼보 벨기에·중국 공장, 중국 지리에 7,800억 원 매각</a> <span class="amet">· 네이버뉴스 12/19 05:35</span></li></ul>
+</article><article class="topic">
+<div class="tnum">02<span class="interest-badge">관심도 80 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:cartech_auto:87065c43b5213d4f">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">전기차 안전성 평가 '1등급 vs 5등급'…어떤 기준으로 평가했나</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.gpkorea.com/news/articleView.html?idxno=149795" target="_blank" rel="noopener">전기차 안전성 평가 '1등급 vs 5등급'…어떤 기준으로 평가했나</a> <span class="amet">· 네이버뉴스 12/19 09:22</span></li><li><a href="http://mbnmoney.mbn.co.kr/news/view?news_no=MM1005987267" target="_blank" rel="noopener">현대차 아이오닉 3, 유럽 안전성 평가서 최고 안전 등급 획득</a> <span class="amet">· 네이버뉴스 12/18 17:34</span></li><li><a href="https://www.electimes.com/news/articleView.html?idxno=376246" target="_blank" rel="noopener">iX3·A6 정부 안전평가 1등급…아이오닉 3는 유럽서 별 다섯</a> <span class="amet">· 네이버뉴스 12/18 17:56</span></li></ul>
+</article><article class="topic">
+<div class="tnum">03<span class="interest-badge">관심도 78 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:cartech_auto:d2d5b4f61c83b7ce">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">올해 중고차 판매 1위 ‘캐스퍼’…내년에도 저가·경차 강세 예고</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.segye.com/newsView/20261218508830?OutUrl=naver" target="_blank" rel="noopener">올해 중고차 판매 1위 ‘캐스퍼’…내년에도 저가·경차 강세 예고</a> <span class="amet">· 네이버뉴스 12/19 08:43</span></li><li><a href="https://www.joongangenews.com/news/articleView.html?idxno=572103" target="_blank" rel="noopener">고물가에 중고차도 실속형 인기...케이카, 내년 시장 트렌드 'SHEEP' 제시</a> <span class="amet">· 네이버뉴스 12/18 17:06</span></li><li><a href="https://www.newsworks.co.kr/news/articleView.html?idxno=907250" target="_blank" rel="noopener">케이카, 정미년 중고차 키워드는 'SHEEP'…저가차·신형 동반 부상</a> <span class="amet">· 네이버뉴스 12/18 10:50</span></li></ul>
+</article><article class="topic">
+<div class="tnum">04<span class="interest-badge">관심도 77 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:cartech_auto:f57ed499f0aecc4c">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">자동차 부품사의 변신은 무죄…CES서 로봇으로 새 먹거리 찾는다 [여車...</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://biz.heraldcorp.com/article/10974259?ref=naver" target="_blank" rel="noopener">자동차 부품사의 변신은 무죄…CES서 로봇으로 새 먹거리 찾는다 [여車...</a> <span class="amet">· 네이버뉴스 12/19 08:00</span></li><li><a href="http://www.the-biz.co.kr/news/articleView.html?idxno=733681" target="_blank" rel="noopener">HL그룹, 로봇∙드론까지 CES 2027서 '섀시 기술' 공개</a> <span class="amet">· 네이버뉴스 12/18 15:24</span></li><li><a href="http://www.smedaily.co.kr/news/articleView.html?idxno=367712" target="_blank" rel="noopener">HL그룹 CES 2027서 섀시 기술 로봇·드론으로 넓힌다</a> <span class="amet">· 네이버뉴스 12/18 10:48</span></li></ul>
+</article><article class="topic">
+<div class="tnum">05<span class="interest-badge">관심도 75 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:cartech_auto:ca08e29ceb62d764">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">TS, 나주서 '사용후 배터리' 신산업 기반 다지는 3자 협약 체결</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="http://www.enewstoday.co.kr/news/articleView.html?idxno=2506250" target="_blank" rel="noopener">TS, 나주서 '사용후 배터리' 신산업 기반 다지는 3자 협약 체결</a> <span class="amet">· 네이버뉴스 12/18 22:04</span></li><li><a href="https://www.lawissue.co.kr/view.php?ud=20261218144048337167191f6c6e_12" target="_blank" rel="noopener">TS, 전남광주통합특별시·나주시와 ‘사용후 배터리’ 안전관리 협력</a> <span class="amet">· 네이버뉴스 12/18 14:42</span></li><li><a href="http://www.efnews.co.kr/news/articleView.html?idxno=134898" target="_blank" rel="noopener">TS-전남광주통합특별시-나주시, 사용후 배터리 산업 육성 협력 맞손</a> <span class="amet">· 네이버뉴스 12/18 10:56</span></li></ul>
+</article></section><section class="cat"><div class="cathead"><span class="dot" style="background:#5a55a5"></span><h2>카테크 · IT</h2></div><article class="topic">
+<div class="tnum">01<span class="interest-badge">관심도 77 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:cartech_it:31f8b09000d1a968">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">[CES 2027] 거인들의 퇴장과 새 판 짜기, 이제 '의전성 순방' 끝내자</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="http://www.seouleconews.com/news/articleView.html?idxno=95770" target="_blank" rel="noopener">[CES 2027] 거인들의 퇴장과 새 판 짜기, 이제 '의전성 순방' 끝내자</a> <span class="amet">· 네이버뉴스 12/19 07:00</span></li><li><a href="https://www.asiatime.co.kr/article/20261218500251" target="_blank" rel="noopener">CES 2027 앞둔 삼성·LG…차세대 '게이밍 모니터' 경쟁 예열</a> <span class="amet">· 네이버뉴스 12/18 14:04</span></li><li><a href="https://www.digitaltoday.co.kr/news/articleView.html?idxno=723768" target="_blank" rel="noopener">CES 2027 관전 포인트…AI로봇·반도체·차세대TV</a> <span class="amet">· 네이버뉴스 12/18 13:32</span></li></ul>
+</article><article class="topic">
+<div class="tnum">02<span class="interest-badge">관심도 73 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:cartech_it:036f6da13e81a9fc">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">북미 주방 겨냥한 삼성전자…CES 신제품 ·현지 공급망 확대</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.asiatime.co.kr/article/20261218500331" target="_blank" rel="noopener">북미 주방 겨냥한 삼성전자…CES 신제품 ·현지 공급망 확대</a> <span class="amet">· 네이버뉴스 12/18 16:02</span></li><li><a href="https://www.thepublic.kr/news/articleView.html?idxno=332125" target="_blank" rel="noopener">삼성전자, CES 2027서 북미 특화 냉장고·인덕션 공개</a> <span class="amet">· 네이버뉴스 12/18 08:20</span></li><li><a href="https://www.newsway.co.kr/news/view?ud=2026121813575053811" target="_blank" rel="noopener">빅테크 줄 세운 삼성전기…3조원 규모 MLCC 공급 본격화</a> <span class="amet">· 네이버뉴스 12/18 14:26</span></li></ul>
+</article><article class="topic">
+<div class="tnum">03<span class="interest-badge">관심도 72 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:cartech_it:4053a925964e10b0">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">삼성디스플레이, 차세대 OLED 앞세워 글로벌 시장 경쟁력 강화</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.e-science.co.kr/news/articleView.html?idxno=142378" target="_blank" rel="noopener">삼성디스플레이, 차세대 OLED 앞세워 글로벌 시장 경쟁력 강화</a> <span class="amet">· 네이버뉴스 12/18 16:08</span></li><li><a href="https://www.businessplus.kr/news/articleView.html?idxno=121699" target="_blank" rel="noopener">[뉴스+]게임이 즐거워진다…삼성·LG, CES서 게이밍 기술 경쟁</a> <span class="amet">· 네이버뉴스 12/18 11:22</span></li><li><a href="https://www.viva100.com/article/20261217500805" target="_blank" rel="noopener">스포츠 특화 AI vs 116형 4색 광원⋯ 삼성·LG, CES서 차세대 TV 맞불</a> <span class="amet">· 네이버뉴스 12/18 06:22</span></li></ul>
+</article></section><section class="cat"><div class="cathead"><span class="dot" style="background:#7c6650"></span><h2>고생물</h2></div><article class="topic">
+<div class="tnum">01<span class="interest-badge">관심도 73 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:paleontology:9f47ff0501280ef5">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">&quot;포켓몬 특별전, 한·일 우호교류에 긍정적…광주 개최 기뻐&quot; [인터뷰]</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.news1.kr/local/gwangju-jeonnam/6392083" target="_blank" rel="noopener">&quot;포켓몬 특별전, 한·일 우호교류에 긍정적…광주 개최 기뻐&quot; [인터뷰]</a> <span class="amet">· 네이버뉴스 12/18 18:31</span></li><li><a href="https://www.etnews.com/20261218000444" target="_blank" rel="noopener">국립광주과학관, '포켓몬 화석 박물관 ' 특별전 개막…日 외 아시아 최초</a> <span class="amet">· 네이버뉴스 12/18 18:08</span></li><li><a href="https://www.jnilbo.com/news/articleView.html?idxno=90000094732" target="_blank" rel="noopener">포켓몬 화석부터 농담곰까지…광주 주말 나들이 어디로</a> <span class="amet">· 네이버뉴스 12/18 01:30</span></li></ul>
+</article><article class="topic">
+<div class="tnum">02<span class="interest-badge">관심도 66 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:paleontology:5d6d412e1b5bdea7">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">벨로키랍토르 한 종 아니었다, 화석 두개골 10점 분석하니 네 종으로 갈...</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.jemin.com/news/articleView.html?idxno=853142" target="_blank" rel="noopener">벨로키랍토르 한 종 아니었다, 화석 두개골 10점 분석하니 네 종으로 갈...</a> <span class="amet">· 네이버뉴스 12/19 09:16</span></li><li><a href="https://www.news1.kr/local/gwangju-jeonnam/6391529" target="_blank" rel="noopener">10m 육식공룡 옆에 포켓몬이…베일 벗은 광주 '포켓몬 화석 박물관 '</a> <span class="amet">· 네이버뉴스 12/18 13:27</span></li><li><a href="https://gamefocus.co.kr/detail.php?number=181163" target="_blank" rel="noopener">국립광주과학관 특별전 '포켓몬 화석 박물관’ 예매 10분만에 12월 입장...</a> <span class="amet">· 네이버뉴스 12/10 13:58</span></li></ul>
+</article><article class="topic">
+<div class="tnum">03<span class="interest-badge">관심도 50 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:paleontology:201cfc4cb74d8a2b">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">피카츄 따라 화석체험…국내 첫 ‘포켓몬 화석 박물관 ’ 가보니</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="http://www.kwangju.co.kr/article.php?aid=1797571800806495007" target="_blank" rel="noopener">피카츄 따라 화석체험…국내 첫 ‘포켓몬 화석 박물관 ’ 가보니</a> <span class="amet">· 네이버뉴스 12/18 14:36</span></li><li><a href="https://www.jnilbo.com/news/articleView.html?idxno=90000092057" target="_blank" rel="noopener">광주서 열리는 '포켓몬 화석 박물관 '…12월 입장권 10분 만에 매진</a> <span class="amet">· 네이버뉴스 12/10 13:55</span></li><li><a href="https://www.gamechosun.co.kr/webzine/article/view.php?no=228817" target="_blank" rel="noopener">포켓몬의 인기는 과학관에서도! '포켓몬 화석 박물관' 12월 개인 입장권...</a> <span class="amet">· 네이버뉴스 12/10 13:48</span></li></ul>
+</article><article class="topic">
+<div class="tnum">04<span class="interest-badge">관심도 44 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:paleontology:afa3548204718a88">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">경기북부어린이 박물관 , 공룡과 상상의 세계로 새롭게 문 연다</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.kgnews.co.kr/news/article.html?no=924291" target="_blank" rel="noopener">경기북부어린이 박물관 , 공룡과 상상의 세계로 새롭게 문 연다</a> <span class="amet">· 네이버뉴스 12/17 13:34</span></li><li><a href="https://www.cnbizm.com/news/articleView.html?idxno=324961" target="_blank" rel="noopener">경기문화재단 경기북부어린이박물관, 개관 10주년을 맞아 박물관 1층 상...</a> <span class="amet">· 네이버뉴스 12/15 23:58</span></li><li><a href="https://weekly.hankooki.com/news/articleView.html?idxno=7198882" target="_blank" rel="noopener">경기북부어린이박물관, AI 입은 공룡 숲…어린이가 연구 원 된다</a> <span class="amet">· 네이버뉴스 12/15 11:50</span></li></ul>
+</article></section><section class="cat"><div class="cathead"><span class="dot" style="background:#8a4f9d"></span><h2>방송연예</h2></div><article class="topic">
+<div class="tnum">01<span class="interest-badge">관심도 87 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:broadcast:5b366e8d6058644f">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">'차트 역주행' 베스티, 데뷔 4900일 만에 음악방송 첫 1위</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.edaily.co.kr/News/Read?newsId=01813846645680160&amp;mediaCodeNo=257&amp;utm_source=naver&amp;utm_medium=referral&amp;utm_campaign=news_syndication&amp;utm_content=original_article" target="_blank" rel="noopener">'차트 역주행' 베스티, 데뷔 4900일 만에 음악방송 첫 1위</a> <span class="amet">· 네이버뉴스 12/19 09:38</span></li><li><a href="https://sports.donga.com/ent/article/all/20261219/135229660/1" target="_blank" rel="noopener">베스티 기적의 역주행…데뷔 4900일 만에 음방 첫 1위</a> <span class="amet">· 네이버뉴스 12/19 08:24</span></li><li><a href="http://www.osen.co.kr/article/G1112925160" target="_blank" rel="noopener">[공식] 베스티, 데뷔 4900여일 만에 첫 음방 1위..역주행→연말무대 '겹...</a> <span class="amet">· 네이버뉴스 12/19 07:53</span></li></ul>
+</article><article class="topic">
+<div class="tnum">02<span class="interest-badge">관심도 84 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:broadcast:1729a71df71f7416">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">베스티, 4,900일 만 첫 1위…'연애의 조건', 뮤직뱅크 정상</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="http://www.dispatch.co.kr/2352397" target="_blank" rel="noopener">베스티, 4,900일 만 첫 1위…'연애의 조건', 뮤직뱅크 정상</a> <span class="amet">· 네이버뉴스 12/19 09:21</span></li><li><a href="https://www.mk.co.kr/article/12238279" target="_blank" rel="noopener">데뷔 13년 만에 드디어…베스티, ‘연애의 조건’으로 ‘뮤직뱅크’ 1위</a> <span class="amet">· 네이버뉴스 12/19 07:33</span></li><li><a href="https://www.jemin.com/news/articleView.html?idxno=852975" target="_blank" rel="noopener">베스티, '가요대축제'서 '연애의 조건' 무대…같은 날 '뮤직뱅크' 1위까...</a> <span class="amet">· 네이버뉴스 12/18 22:22</span></li></ul>
+</article><article class="topic">
+<div class="tnum">03<span class="interest-badge">관심도 82 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:broadcast:2f0d19f9a34dcf8a">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">베스티, 이런 날도 오네요…13년만의 역주행으로 되찾은 무대[이슈S]</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.spotvnews.co.kr/news/articleView.html?idxno=1025852" target="_blank" rel="noopener">베스티, 이런 날도 오네요…13년만의 역주행으로 되찾은 무대[이슈S]</a> <span class="amet">· 네이버뉴스 12/19 09:18</span></li><li><a href="https://www.newsis.com/view/NISX20261218_0003915719" target="_blank" rel="noopener">베스티 '연애의 조건', 13년 만의 역주행 기적…데뷔 첫 음방 1위</a> <span class="amet">· 연예 12/18 22:54</span></li><li><a href="https://www.yonhapnewstv.co.kr/news/AKR20261218221138vv5" target="_blank" rel="noopener">'연애의 조건' 역주행 신화…베스티, 13년 만에 첫 지상파 음방 1위</a> <span class="amet">· 연합뉴스TV :: 대한민국 뉴스의 시작. 채널 23 » 문화·연예 12/18 22:11</span></li></ul>
+</article><article class="topic">
+<div class="tnum">04<span class="interest-badge">관심도 79 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:broadcast:5cab455a8991bd63">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">[단독] 하정우♥차정원 결혼한 날, 모델 부부 탄생..게바라♥홍보현, 연...</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="http://www.osen.co.kr/article/G1112925050" target="_blank" rel="noopener">[단독] 하정우♥차정원 결혼한 날, 모델 부부 탄생..게바라♥홍보현, 연...</a> <span class="amet">· 네이버뉴스 12/19 07:23</span></li><li><a href="https://www.yonhapnewstv.co.kr/news/MYH20261218132225Kc1" target="_blank" rel="noopener">[센터엔터] 하정우, 결혼식 사진 직접 공개…차정원도 손편지外</a> <span class="amet">· 연합뉴스TV :: 대한민국 뉴스의 시작. 채널 23 » 문화·연예 12/18 13:22</span></li><li><a href="https://www.newsen.com/news_view.php?uid=202612182004576110" target="_blank" rel="noopener">하정우 장가보낸 김용건, 브뤼셀서 남의 결혼 축하‥80세의 현란한 몸짓...</a> <span class="amet">· 네이버뉴스 12/18 21:53</span></li></ul>
+</article><article class="topic">
+<div class="tnum">05<span class="interest-badge">관심도 77 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:broadcast:e23b5bceb3c5361c">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">아이유·변우석 둘 다 '불참'…'2026 MBC 연기대상', 대상은 지성 vs 공효...</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://mhnse.com/news/articleView.html?idxno=1741868" target="_blank" rel="noopener">아이유·변우석 둘 다 '불참'…'2026 MBC 연기대상', 대상은 지성 vs 공효...</a> <span class="amet">· 네이버뉴스 12/19 08:31</span></li><li><a href="https://www.xportsnews.com/article/2230057" target="_blank" rel="noopener">아이유, 변우석과 재회 대신 허남준 택했다…'대군부인' 아쉬움 딛고 본...</a> <span class="amet">· 네이버뉴스 12/18 13:57</span></li><li><a href="https://www.tenasia.co.kr/article/2026121768864" target="_blank" rel="noopener">데뷔 2년차 아이돌, 벌써 배우 데뷔…춤만 추긴 아까운 틱톡, 200억 달러...</a> <span class="amet">· 네이버뉴스 12/18 08:01</span></li></ul>
+</article></section><section class="cat"><div class="cathead"><span class="dot" style="background:#b36b00"></span><h2>스포츠</h2></div><article class="topic">
+<div class="tnum">01<span class="interest-badge">관심도 87 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:sports:9e1a8e8b549d20ef">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">'김민재 풀타임' 뮌헨, 브레멘에 2대 0 완승…3경기만의 승리</div>
+<p class="tbasis">스포츠 - SBS 뉴스 섹션 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://news.sbs.co.kr/news/endPage.do?news_id=N1008900558&amp;plink=RSSLINK&amp;cooper=RSSREADER" target="_blank" rel="noopener">'김민재 풀타임' 뮌헨, 브레멘에 2대 0 완승…3경기만의 승리</a> <span class="amet">· 스포츠 - SBS 뉴스 섹션 12/19 09:39</span></li><li><a href="https://www.yna.co.kr/view/AKR20261219020100007?input=1195m" target="_blank" rel="noopener">'김민재 풀타임' 뮌헨, 브레멘에 2-0 완승…3경기만의 승리</a> <span class="amet">· 네이버뉴스 12/19 08:10</span></li><li><a href="https://www.yonhapnewstv.co.kr/news/AKR20261219084519yR9" target="_blank" rel="noopener">김민재 풀타임 뛴 뮌헨, 브레멘에 2-0 승리…철벽 수비 통했다</a> <span class="amet">· 연합뉴스TV :: 대한민국 뉴스의 시작. 채널 23 » 스포츠 12/19 08:45</span></li></ul>
+</article><article class="topic">
+<div class="tnum">02<span class="interest-badge">관심도 87 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:sports:2d65e60de8bf0d79">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">손나은 동생 손새은, LG 임찬규와 5년 열애 끝 오늘(19일) 결혼</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="http://www.stoo.com/article.php?aid=110447595859" target="_blank" rel="noopener">손나은 동생 손새은, LG 임찬규와 5년 열애 끝 오늘(19일) 결혼</a> <span class="amet">· 네이버뉴스 12/19 09:42</span></li><li><a href="https://www.newsis.com/view/NISX20261219_0003915829" target="_blank" rel="noopener">손나은, 'LG 다승왕' 임찬규 처형 된다…동생 손새은 오늘 결혼</a> <span class="amet">· 스포츠 12/19 08:05</span></li><li><a href="https://www.mt.co.kr/entertainment/2026/12/19/2026121907462989502" target="_blank" rel="noopener">LG 다승왕 임찬규, '손나은 동생'과 오늘 결혼…5년 열애 결실</a> <span class="amet">· 네이버뉴스 12/19 07:51</span></li></ul>
+</article><article class="topic">
+<div class="tnum">03<span class="interest-badge">관심도 86 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:sports:97b52e281dc705c9">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">프로축구 연맹, 2개월 이상 임금체불 파주FC 지원</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.dailian.co.kr/news/view/1729372/?sc=Naver" target="_blank" rel="noopener">프로축구 연맹, 2개월 이상 임금체불 파주FC 지원</a> <span class="amet">· 네이버뉴스 12/19 09:19</span></li><li><a href="https://www.thesportstimes.co.kr/news/articleView.html?idxno=378462" target="_blank" rel="noopener">프로축구 연맹, '임금체불' 2개월 이상 길어지는 K리그2 파주FC에 전액 융...</a> <span class="amet">· 네이버뉴스 12/19 07:05</span></li><li><a href="https://www.sportsworldi.com/newsView/20261219500816" target="_blank" rel="noopener">K리그2 파주 임금체불 사태… 프로축구 연맹, 체불 급여 융자 지원</a> <span class="amet">· 네이버뉴스 12/19 06:03</span></li></ul>
+</article><article class="topic">
+<div class="tnum">04<span class="interest-badge">관심도 80 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:sports:6e080235278cc318">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">'정식 사령탑' 모레노 축구 대표팀 감독 &quot;야망 갖춘 팀 만들 것&quot;</div>
+<p class="tbasis">스포츠 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.newsis.com/view/NISX20261219_0003915856" target="_blank" rel="noopener">'정식 사령탑' 모레노 축구 대표팀 감독 &quot;야망 갖춘 팀 만들 것&quot;</a> <span class="amet">· 스포츠 12/19 09:36</span></li><li><a href="http://www.breaknews.com/1261603" target="_blank" rel="noopener">모레노 감독, 韓 축구 대표팀 정식 사령탑 선임..“모든 경기 승리가 목...</a> <span class="amet">· 네이버뉴스 12/18 13:26</span></li><li><a href="https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743008&amp;ref=A" target="_blank" rel="noopener">‘정식’ 감독된 모레노 “닭살 돋는 축구 …손흥민 주장 유지”</a> <span class="amet">· 네이버뉴스 12/18 21:49</span></li></ul>
+</article><article class="topic">
+<div class="tnum">05<span class="interest-badge">관심도 79 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:sports:0e2c5059b0744445">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">美도 주목한 삼성 디아즈 계약, 전 경기 출전에 129타점인데 ‘20만 달러...</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://mhnse.com/news/articleView.html?idxno=1742484" target="_blank" rel="noopener">美도 주목한 삼성 디아즈 계약, 전 경기 출전에 129타점인데 ‘20만 달러...</a> <span class="amet">· 네이버뉴스 12/19 09:49</span></li><li><a href="https://www.newsis.com/view/NISX20261217_0003913845" target="_blank" rel="noopener">[2026년 스포츠 10대뉴스②]삼성, 12년 만에 우승…역대 최다 1277만 관중</a> <span class="amet">· 스포츠 12/18 06:10</span></li><li><a href="https://www.yonhapnewstv.co.kr/news/MYH20261218233141hhL" target="_blank" rel="noopener">프로야구, 내년 3월 20일 '플레이 볼'…6월부터 주말 경기, 오후 6시 개시</a> <span class="amet">· 연합뉴스TV :: 대한민국 뉴스의 시작. 채널 23 » 스포츠 12/18 23:31</span></li></ul>
+</article></section><section class="cat"><div class="cathead"><span class="dot" style="background:#b04e78"></span><h2>패션뷰티</h2></div><article class="topic">
+<div class="tnum">01<span class="interest-badge">관심도 82 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:fashion_beauty:071ad98aa95b87bf">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">이정재 &quot;참담한 심정&quot;…퉁퉁 부은 민낯·20년 피부 고민 공개</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.newsis.com/view/NISX20261219_0003915791" target="_blank" rel="noopener">이정재 &quot;참담한 심정&quot;…퉁퉁 부은 민낯·20년 피부 고민 공개</a> <span class="amet">· 네이버뉴스 12/19 06:11</span></li><li><a href="https://www.topstarnews.net/news/articleView.html?idxno=16304362" target="_blank" rel="noopener">이정재 근황, 피부 트러블 공개</a> <span class="amet">· 네이버뉴스 12/18 23:32</span></li><li><a href="https://www.wikitree.co.kr/articles/1184526" target="_blank" rel="noopener">이정재가 정말 심각했던 민낯 트러블 공개하자... 누리꾼들 반응이 심상...</a> <span class="amet">· 네이버뉴스 12/18 22:16</span></li></ul>
+</article><article class="topic">
+<div class="tnum">02<span class="interest-badge">관심도 76 · 기사 기반</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:fashion_beauty:0e7e54c35218614e">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">쿠쿠 뷰티 디바이스 '메디킨', 라방서 3초당 1대 판매...네이버 연말 세...</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.consumernews.co.kr/news/articleView.html?idxno=770924" target="_blank" rel="noopener">쿠쿠 뷰티 디바이스 '메디킨', 라방서 3초당 1대 판매...네이버 연말 세...</a> <span class="amet">· 네이버뉴스 12/18 18:40</span></li><li><a href="http://www.segyebiz.com/newsView/20261218512838?OutUrl=naver" target="_blank" rel="noopener">쿠쿠, ‘메디킨 트리플 콤보 멀티 스킨케어 디바이스’ 쇼핑 라이브 마...</a> <span class="amet">· 네이버뉴스 12/18 17:06</span></li><li><a href="https://www.lawissue.co.kr/view.php?ud=202612181634154429aeda69934_12" target="_blank" rel="noopener">쿠쿠 ‘메디킨 트리플 콤보 멀티 스킨케어 디바이스’, 쇼핑 라이브 성...</a> <span class="amet">· 네이버뉴스 12/18 17:00</span></li></ul>
+</article><article class="topic">
+<div class="tnum">03<span class="interest-badge">관심도 54.3 · 검색 트렌드</span></div>
+<div class="topic-tools"><label class="complete-toggle">
+<input class="topic-check" type="checkbox" data-topic-id="2026-12-19-095640:fashion_beauty:6601136f83f1a3b9">
+<span>완료 표시</span></label><span class="complete-note">이 브라우저에 저장</span></div>
+<div class="ttitle">[뉴스워커_이정재] 스킨케어 브랜드 '스스로' 론칭…세럼·크림·미스트...</div>
+<p class="tbasis">네이버뉴스 등 3개 기사</p>
+
+<ul class="arts"><li><a href="https://www.newsworker.co.kr/news/articleView.html?idxno=520657" target="_blank" rel="noopener">[뉴스워커_이정재] 스킨케어 브랜드 '스스로' 론칭…세럼·크림·미스트...</a> <span class="amet">· 네이버뉴스 12/18 23:10</span></li><li><a href="https://www.seoul.co.kr/news/economy/2026/12/18/20261218500217?wlog_tag3=naver" target="_blank" rel="noopener">이정재, 스킨케어 브랜드 ‘스스로’ 정식 론칭…틱톡서 개발 비하인드...</a> <span class="amet">· 네이버뉴스 12/18 15:44</span></li><li><a href="https://www.hankyung.com/article/202612189172O" target="_blank" rel="noopener">배우 이정재, 스킨케어 브랜드 '스스로' 출시…틱톡서 제품 개발 과정 ...</a> <span class="amet">· 네이버뉴스 12/18 16:11</span></li></ul>
+</article></section>
+<footer>같은 날짜에 다시 실행된 브리핑도 이 페이지에서 확인할 수 있습니다.</footer>
+</div><script>
+(() => {
+  const storageKey = 'blogBriefingCompletedTopics';
+  const read = () => {
+    try { return JSON.parse(localStorage.getItem(storageKey) || '{}'); }
+    catch (_) { return {}; }
+  };
+  const write = (value) => {
+    try { localStorage.setItem(storageKey, JSON.stringify(value)); }
+    catch (_) {}
+  };
+  const refresh = () => {
+    const saved = read();
+    let done = 0;
+    document.querySelectorAll('.topic-check').forEach((input) => {
+      const checked = Boolean(saved[input.dataset.topicId]);
+      input.checked = checked;
+      const card = input.closest('.topic');
+      if (card) card.classList.toggle('completed', checked);
+      if (checked) done += 1;
+    });
+    document.querySelectorAll('[data-check-summary]').forEach((el) => {
+      el.textContent = `완료 ${done} / 전체 ${document.querySelectorAll('.topic-check').length}`;
+    });
+  };
+  document.querySelectorAll('.topic-check').forEach((input) => {
+    input.addEventListener('change', () => {
+      const saved = read();
+      if (input.checked) saved[input.dataset.topicId] = true;
+      else delete saved[input.dataset.topicId];
+      write(saved);
+      refresh();
+    });
+  });
+  document.querySelectorAll('[data-reset-checks]').forEach((button) => {
+    button.addEventListener('click', () => {
+      if (!window.confirm('이 페이지의 완료 표시를 모두 지울까요?')) return;
+      const saved = read();
+      document.querySelectorAll('.topic-check').forEach((input) => delete saved[input.dataset.topicId]);
+      write(saved);
+      refresh();
+    });
+  });
+  document.querySelectorAll('[data-title-picker]').forEach((picker) => {
+    const selected = picker.querySelector('[data-selected-title]');
+    const copyButton = picker.querySelector('[data-copy-title]');
+    const inputs = picker.querySelectorAll('input[name="headline"]');
+    inputs.forEach((input) => input.addEventListener('change', () => {
+      if (selected) selected.textContent = input.value;
+    }));
+    if (copyButton) copyButton.addEventListener('click', async () => {
+      const input = picker.querySelector('input[name="headline"]:checked');
+      if (!input) { if (selected) selected.textContent = '먼저 제목을 선택하세요.'; return; }
+      try {
+        await navigator.clipboard.writeText(input.value);
+        if (selected) selected.textContent = '복사 완료: ' + input.value;
+      } catch (_) {
+        if (selected) selected.textContent = '복사할 제목: ' + input.value;
+      }
+    });
+  });
+  refresh();
+})();
+</script></body></html>
